@@ -1,0 +1,13 @@
+,,easy,medium,hard,bridge,comparison
+gemma3:4b,Straight,0.268,0.321,0.232,0.135,0.412
+gemma3:4b,RAG,0.63,0.684,0.506,0.59,0.624
+gemma3:4b,Agentic RAG,0.634,0.676,0.522,0.63,0.591
+llama3.2:3b,Straight,0.309,0.246,0.256,0.185,0.356
+llama3.2:3b,RAG,0.672,0.753,0.547,0.658,0.656
+llama3.2:3b,Agentic RAG,0.672,0.753,0.557,0.665,0.656
+phi4-mini:latest,Straight,0.282,0.187,0.168,0.15,0.275
+phi4-mini:latest,RAG,0.589,0.678,0.554,0.632,0.582
+phi4-mini:latest,Agentic RAG,0.592,0.721,0.546,0.661,0.579
+qwen3.5:4b,Straight,0.335,0.303,0.287,0.138,0.478
+qwen3.5:4b,RAG,0.673,0.772,0.636,0.674,0.713
+qwen3.5:4b,Agentic RAG,0.67,0.799,0.669,0.728,0.698

@@ -1,0 +1,13 @@
+model,level,em,f1,contains,seconds,n
+gemma3:4b,easy,0.21,0.268,0.26,1.789,100
+gemma3:4b,hard,0.18,0.232,0.2,1.521,100
+gemma3:4b,medium,0.24,0.321,0.24,1.408,100
+llama3.2:3b,easy,0.19,0.309,0.33,1.117,100
+llama3.2:3b,hard,0.17,0.256,0.34,1.294,100
+llama3.2:3b,medium,0.18,0.246,0.29,1.283,100
+phi4-mini:latest,easy,0.16,0.282,0.31,1.892,100
+phi4-mini:latest,hard,0.09,0.168,0.25,2.341,100
+phi4-mini:latest,medium,0.12,0.187,0.29,1.839,100
+qwen3.5:4b,easy,0.24,0.335,0.31,2.532,100
+qwen3.5:4b,hard,0.2,0.287,0.23,2.125,100
+qwen3.5:4b,medium,0.26,0.303,0.26,2.237,100
